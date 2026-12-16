@@ -147,24 +147,24 @@ node bin/cli.mjs --preflight # 배포 오염·라이선스·shebang 개행 검�
 
 ## 에이전트
 
-Claude Code의 모델 등급을 표기했다. Codex의 추론 강도는 high·medium·low로 대응한다.
+Claude Code는 모델 등급, Codex는 모델 ID와 추론 강도를 표기했다. Codex는 설계(`gpt-6.3-astra`), 계약·검수(`gpt-6.2-sol`), 구현(`gpt-6.1-terra`), 정형 작업(`gpt-6-luna`)으로 나눠 배정하며, 값은 `.codex/agents/*.toml`에서 바꾼다.
 
-| 에이전트 | 역할 | Claude 모델 |
-|---|---|---|
-| `business-analyst` | Phase 0 Gate 1 독립 세션에서 요구사항 문답·Gherkin 완성본 사용자 승인 | sonnet |
-| `system-architect` | 기술 스택·구조·규약·소유권 확정, 도메인 경계 설계 | opus |
-| `issue-pm` | 마이크로 태스크 분할, GitHub/GitLab 이슈 생성, 작업 브랜치 파생 | haiku |
-| `tech-leader` | FE/BE/QA가 병렬 개발할 수 있는 인터페이스 계약 설계 | sonnet |
-| `frontend-qa` | CASE_REVIEW에서 테스트 명세 사용자 승인 확인, WRITE_TESTS에서 승인된 UI 케이스의 Red 테스트 작성 | sonnet |
-| `frontend-developer` | 계약과 테스트를 만족하는 UI·클라이언트 상태 구현 | sonnet |
-| `backend-qa` | CASE_REVIEW에서 테스트 명세 사용자 승인 확인, WRITE_TESTS에서 승인된 서버 케이스의 Red 테스트 작성 | sonnet |
-| `backend-developer` | 계층 분리·트랜잭션·구조화 로깅을 지킨 서버 로직 구현 | sonnet |
-| `db-engineer` | 스키마·마이그레이션·인덱스·시드 구현 (데이터 계층 소유자) | sonnet |
-| `code-reviewer` | 계약·규약·보안·성능 검수, 승인/반려 게이트키퍼 | sonnet |
-| `devops-engineer` | 실행 환경·설치 스크립트·CI/CD·관측성 구축 | sonnet |
-| `e2e-tester` | 실제 실행 환경에서 사용자 시나리오 통합 검증 | sonnet |
-| `release-manager` | 원격 Push 및 PR/MR 생성 | haiku |
-| `tech-writer` | API 명세·아키텍처 개요(ADR)·운영 가이드 문서화 | haiku |
+| 에이전트 | 역할 | Claude 모델 | Codex 모델 (추론 강도) |
+|---|---|---|---|
+| `business-analyst` | Phase 0 Gate 1 독립 세션에서 요구사항 문답·Gherkin 완성본 사용자 승인 | sonnet | `gpt-6.3-astra` (low) |
+| `system-architect` | 기술 스택·구조·규약·소유권 확정, 도메인 경계 설계 | opus | `gpt-6.3-astra` (medium) |
+| `issue-pm` | 마이크로 태스크 분할, GitHub/GitLab 이슈 생성, 작업 브랜치 파생 | haiku | `gpt-6-luna` (low) |
+| `tech-leader` | FE/BE/QA가 병렬 개발할 수 있는 인터페이스 계약 설계 | sonnet | `gpt-6.2-sol` (medium) |
+| `frontend-qa` | CASE_REVIEW에서 테스트 명세 사용자 승인 확인, WRITE_TESTS에서 승인된 UI 케이스의 Red 테스트 작성 | sonnet | `gpt-6.2-sol` (medium) |
+| `frontend-developer` | 계약과 테스트를 만족하는 UI·클라이언트 상태 구현 | sonnet | `gpt-6.1-terra` (medium) |
+| `backend-qa` | CASE_REVIEW에서 테스트 명세 사용자 승인 확인, WRITE_TESTS에서 승인된 서버 케이스의 Red 테스트 작성 | sonnet | `gpt-6.2-sol` (medium) |
+| `backend-developer` | 계층 분리·트랜잭션·구조화 로깅을 지킨 서버 로직 구현 | sonnet | `gpt-6.1-terra` (medium) |
+| `db-engineer` | 스키마·마이그레이션·인덱스·시드 구현 (데이터 계층 소유자) | sonnet | `gpt-6.1-terra` (medium) |
+| `code-reviewer` | 계약·규약·보안·성능 검수, 승인/반려 게이트키퍼 | sonnet | `gpt-6.2-sol` (medium) |
+| `devops-engineer` | 실행 환경·설치 스크립트·CI/CD·관측성 구축 | sonnet | `gpt-6.1-terra` (medium) |
+| `e2e-tester` | 실제 실행 환경에서 사용자 시나리오 통합 검증 | sonnet | `gpt-6.1-terra` (medium) |
+| `release-manager` | 원격 Push 및 PR/MR 생성 | haiku | `gpt-6-luna` (low) |
+| `tech-writer` | API 명세·아키텍처 개요(ADR)·운영 가이드 문서화 | haiku | `gpt-6-luna` (low) |
 
 ## 스킬
 

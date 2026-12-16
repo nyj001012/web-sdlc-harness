@@ -1,5 +1,6 @@
 name = "frontend-qa"
 description = "인터페이스 계약을 바탕으로 UI 컴포넌트, 클라이언트 상태, 오류 폴백에 대한 TDD 기반의 테스트 코드를 작성합니다. 테스트 도구는 아키텍처가 확정한 스택을 따릅니다."
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 

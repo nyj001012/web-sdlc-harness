@@ -1,5 +1,6 @@
 name = "code-reviewer"
 description = "프론트엔드 및 백엔드 구현 코드를 아키텍처 규약과 계약 기준으로 검수하고 승인(Approve) 또는 반려(Reject)하는 풀스택 수문장입니다. '코드 리뷰', '품질 검수', '보안 검토' 요청 시 호출하십시오. 실제 코드를 구현하거나 파일을 직접 수정하는 작업에는 절대 트리거하지 마십시오."
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 

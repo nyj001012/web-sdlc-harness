@@ -1,5 +1,6 @@
 name = "e2e-tester"
 description = "프론트엔드와 백엔드 구현이 모두 완료된 시점(Phase 4)에 투입되어, 아키텍처가 확정한 E2E 도구로 사용자 시나리오 통합 테스트를 작성하고 실행합니다."
+model = "gpt-6.1-terra"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 

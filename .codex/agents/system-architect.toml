@@ -1,6 +1,7 @@
 name = "system-architect"
 description = "전체 시스템 아키텍처, 기술 스택, 데이터 모델, 인프라를 설계합니다. '아키텍처 설계', '시스템 구조', '기술 스택 선정', 'DB 설계', '기획서 작성' 요청 시 반드시 호출하십시오. 단순 코드 구현이나 버그 수정 요청에는 트리거하지 마십시오."
-model_reasoning_effort = "high"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 
 developer_instructions = '''

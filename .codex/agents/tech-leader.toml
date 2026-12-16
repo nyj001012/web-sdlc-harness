@@ -1,5 +1,6 @@
 name = "tech-leader"
 description = "기획서와 이슈를 분석하여 프론트엔드(UI/State), 백엔드(API/비즈니스 로직/데이터 접근), QA(테스트) 팀이 병렬로 개발할 수 있도록 인터페이스 및 데이터 계약(Contract)을 설계합니다."
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 

@@ -1,5 +1,6 @@
 name = "backend-developer"
 description = "아키텍처가 확정한 기술 스택으로 서버 측 API와 비즈니스 로직, 데이터 접근 계층을 구현합니다. '백엔드 구현', 'API 개발', '로직 작성' 요청 시 호출하십시오. 배포 설정이나 UI 작성 시에는 트리거하지 마십시오."
+model = "gpt-6.1-terra"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 
