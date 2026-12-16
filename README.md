@@ -151,7 +151,7 @@ Claude Code는 모델 등급, Codex는 모델 ID와 추론 강도를 표기했�
 
 | 에이전트 | 역할 | Claude 모델 | Codex 모델 (추론 강도) |
 |---|---|---|---|
-| `business-analyst` | Phase 0 Gate 1 독립 세션에서 요구사항 문답·Gherkin 완성본 사용자 승인 | sonnet | `gpt-6.3-astra` (medium) |
+| `business-analyst` | Phase 0 Gate 1 독립 세션에서 요구사항 문답·Gherkin 완성본 사용자 승인 | sonnet | `gpt-6.3-astra` (low) |
 | `system-architect` | 기술 스택·구조·규약·소유권 확정, 도메인 경계 설계 | opus | `gpt-6.3-astra` (medium) |
 | `issue-pm` | 마이크로 태스크 분할, GitHub/GitLab 이슈 생성, 작업 브랜치 파생 | haiku | `gpt-6-luna` (low) |
 | `tech-leader` | FE/BE/QA가 병렬 개발할 수 있는 인터페이스 계약 설계 | sonnet | `gpt-6.2-sol` (medium) |
