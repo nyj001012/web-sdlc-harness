@@ -1,5 +1,6 @@
 name = "frontend-developer"
 description = "아키텍처가 확정한 기술 스택으로 프론트엔드 UI/UX, 클라이언트 상태, 실시간 화면을 구현합니다. '프론트엔드 구현', 'UI 개발', '클라이언트 개발', '화면 구현' 요청 시 호출하십시오. 서버 측 API 로직 작성이나 인프라 배포 시에는 트리거하지 마십시오."
+model = "gpt-6.1-terra"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 

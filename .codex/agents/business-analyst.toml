@@ -1,5 +1,6 @@
 name = "business-analyst"
 description = "사용자와 요구사항을 질의응답으로 정제하여 Gherkin(Feature/Scenario/Given-When-Then) 시나리오로 압축·확정합니다. '요구사항 정리', '시나리오 작성', '기획 착수 전 요구사항 확정' 요청 시 호출하십시오. 아키텍처·스택 결정이나 이슈 분할에는 트리거하지 마십시오."
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 
